@@ -76,6 +76,14 @@ h2{font-size:23px;margin:28px 0 4px;overflow-wrap:break-word} h2 small{color:#77
 .copy-btn:active{transform:scale(.97)}
 .check{background:#fff;border:2px solid #16161d;border-radius:20px;padding:16px;text-align:center;box-shadow:4px 4px 0 #16161d}
 .check img{max-width:100%;height:auto;border-radius:14px}
+.contact{background:linear-gradient(135deg,#16161d,#24304d);color:#fff;border:2px solid #16161d;border-radius:20px;padding:18px;text-align:center;box-shadow:4px 4px 0 #e63946}
+.contact .email{font-size:clamp(17px,5vw,23px);font-weight:900;color:#ffd60a;overflow-wrap:anywhere;margin:8px 0}
+.contact p{line-height:1.5;margin:8px 0}
+.contact-topics{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin:12px 0}
+.contact-topics span{background:#fff;color:#16161d;border-radius:999px;padding:7px 11px;font-weight:800;font-size:13px}
+.contact-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:14px}
+.mail-btn{background:#e63946;color:#fff;border:2px solid #fff;font-weight:900;font-size:16px;padding:14px 20px;border-radius:999px;text-decoration:none;min-height:52px;display:inline-flex;align-items:center}
+.copy-email-btn{background:#ffd60a;color:#16161d;border:2px solid #ffd60a;font-weight:900;font-size:15px;padding:13px 18px;border-radius:999px;cursor:pointer;min-height:52px}
 .hidden{display:none!important} .noresult{text-align:center;color:#777;padding:30px 0}
 footer{text-align:center;color:#777;margin-top:36px;font-size:14px;overflow-wrap:break-word}
 .followbar{position:fixed;left:0;right:0;bottom:0;background:#16161d;padding:12px 12px calc(12px + env(safe-area-inset-bottom));text-align:center;z-index:20}
@@ -155,6 +163,17 @@ footer{text-align:center;color:#777;margin-top:36px;font-size:14px;overflow-wrap
   <p><b>Save panni vechukungo nga</b> — scam call vandha, first idha check pannunga nga.</p>
   <button type="button" class="copy-btn" id="copy-checklist">📋 Checklist copy pannunga nga</button>
   <p class="sdesc">Copy panni family WhatsApp-la share pannunga nga 🙏</p></div></section>
+  <section id="contact"><h2>📩 Contact pannunga nga</h2>
+  <div class="contact">
+  <p><b>IT job help, AI safety guidance, resources, mentorship</b> — edhu venumnaalum email pannunga nga. Unga kelvi, goal, ippo irukkura level sollunga nga; mudinja alavukku guide panrom nga 🙏</p>
+  <div class="contact-topics"><span>💼 IT Job Help</span><span>🛡️ AI Safety Guidance</span><span>📚 Resources</span><span>🤝 Mentorship</span></div>
+  <p class="email">airisk4u@gmail.com</p>
+  <div class="contact-actions">
+    <a class="mail-btn" href="mailto:airisk4u@gmail.com?subject=AiRisk4u%20Help%20Request%20nga&amp;body=Vanakkam%20nga%2C%0A%0AEnakku%20help%20venum%3A%20IT%20job%20help%20%2F%20AI%20safety%20guidance%20%2F%20resources%20%2F%20mentorship%0AEn%20goal%3A%20%0AEn%20current%20level%3A%20%0A%0ANandri%20nga!">✉️ Email pannunga nga</a>
+    <button type="button" class="copy-email-btn" id="copy-email">📋 Email copy pannunga nga</button>
+  </div>
+  <p>Password, OTP, PIN, bank details email-la anuppadheenga nga 🛡️</p>
+  </div></section>
 <nav>
   <input class="search" id="q" type="search" placeholder="🔍 Search pannunga nga — scam, job, free, Gemini…" aria-label="Search videos">
   <div class="chips" id="chips"><button type="button" class="chip active" aria-pressed="true" data-filter="ALL">🔥 Ellaame</button><button type="button" class="chip" aria-pressed="false" data-filter="aiyo-scam-nga">🛡️ AIYO SCAM NGA! (7)</button><button type="button" class="chip" aria-pressed="false" data-filter="marana-ai-update-nga">🚀 MARANA AI UPDATE NGA! (28)</button><button type="button" class="chip" aria-pressed="false" data-filter="oru-ai-trick-nga">⚡ ORU AI TRICK NGA! (6)</button><button type="button" class="chip" aria-pressed="false" data-filter="ai-basics-simple-nga">🎓 AI BASICS SIMPLE NGA! (2)</button><button type="button" class="chip" aria-pressed="false" data-filter="ai-nejam-vs-poi-nga">😱 AI NEJAM vs POI NGA! (5)</button><button type="button" class="chip" aria-pressed="false" data-filter="ai-job-ready-nga">💼 AI JOB READY NGA! (3)</button></div>
@@ -378,7 +397,7 @@ footer{text-align:center;color:#777;margin-top:36px;font-size:14px;overflow-wrap
       <h3>Interview practice AI-oda 🎯</h3>
       <p class="meta"><span>Day 2/100</span><span class='views'>👁 118 views</span><span class="watch">Watch pannunga nga →</span></p></div></a></div></section>
   <p class="noresult hidden" id="noresult">Aiyo nga, andha search-ku video illa. Vera word try pannunga nga 🙏</p>
-  <footer>AiRisk4u Hub - Ella video series wise nga · Daily AI updates Tanglish-la nga<br>Follow pannunga, miss pannadheenga nga! 🙏</footer>
+  <footer>AiRisk4u Hub - Ella video series wise nga · Daily AI updates Tanglish-la nga<br>📩 <a href="mailto:airisk4u@gmail.com">airisk4u@gmail.com</a> · IT job help, AI safety guidance, resources, mentorship<br>Follow pannunga, miss pannadheenga nga! 🙏</footer>
 </main></div>
 <div class="followbar"><a href="https://www.instagram.com/airisk4u/" target="_blank" rel="noopener">👉 Follow pannunga, daily AI updates Tanglish-la!</a></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -398,7 +417,7 @@ function apply(){
     sec.classList.toggle('hidden',secVisible===0);
   });
   const searching=filter!=='ALL'||term;
-  ['poll','start','best','keywords','checklist'].forEach(id=>document.getElementById(id).classList.toggle('hidden',searching));
+  ['poll','start','best','keywords','checklist','contact'].forEach(id=>document.getElementById(id).classList.toggle('hidden',searching));
   document.getElementById('noresult').classList.toggle('hidden',visible>0);
   document.getElementById('result-count').textContent=visible+' videos nga';
 }
@@ -430,6 +449,8 @@ document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',(
   copyText(b.dataset.copy,'✅ '+b.dataset.copy+' copy aayiduchu nga! Reel comment-la paste pannunga nga')));
 document.getElementById('copy-checklist').addEventListener('click',()=>
   copyText(CHECKLIST,'✅ Checklist copy aayiduchu nga! Family-ku share pannunga nga 🙏'));
+document.getElementById('copy-email').addEventListener('click',()=>
+  copyText('airisk4u@gmail.com','✅ Email copy aayiduchu nga! airisk4u@gmail.com'));
 const pollResult=document.getElementById('poll-result');
 document.querySelectorAll('[data-poll]').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('[data-poll]').forEach(x=>{const on=x===b;x.classList.toggle('active',on);x.setAttribute('aria-pressed',on);});
