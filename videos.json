@@ -1,12 +1,12 @@
 {
- "total": 50,
+ "total": 51,
  "counts": {
   "AIYO SCAM NGA!": 7,
   "MARANA AI UPDATE NGA!": 28,
   "ORU AI TRICK NGA!": 6,
   "AI BASICS SIMPLE NGA!": 2,
   "AI NEJAM vs POI NGA!": 5,
-  "AI JOB READY NGA!": 2
+  "AI JOB READY NGA!": 3
  },
  "videos": [
   {
@@ -18,6 +18,16 @@
    "link": "https://www.instagram.com/reel/DhT-MViJVhR/",
    "views": 14,
    "topic": "Luma Build Timeline Editor 22 Dec: multi-track editor on board, cut/trim/sound/captions/looks, agent fixes shots; caveat beta eligible paid tiers, credits"
+  },
+  {
+   "series": "AI JOB READY NGA!",
+   "series_slug": "ai-job-ready-nga",
+   "title": "AI vandha job poguma?",
+   "day": "Day 4/100",
+   "date": "2026-12-24",
+   "link": "https://www.instagram.com/reel/DhVXsZlQdPQ/",
+   "views": 0,
+   "topic": "Job pogadhu, AI theriyadhavanga risk; daily AI skill prompt/check/correct"
   },
   {
    "series": "ORU AI TRICK NGA!",
