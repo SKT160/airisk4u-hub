@@ -16,28 +16,8 @@
    "day": "Day 4/100",
    "date": "2026-12-24",
    "link": "https://www.instagram.com/reel/DhT-MViJVhR/",
-   "views": 14,
+   "views": 60,
    "topic": "Luma Build Timeline Editor 22 Dec: multi-track editor on board, cut/trim/sound/captions/looks, agent fixes shots; caveat beta eligible paid tiers, credits"
-  },
-  {
-   "series": "AI NEJAM vs POI NGA!",
-   "series_slug": "ai-nejam-vs-poi-nga",
-   "title": "AI-KU AI-KU KALYAANAMA NGA?!",
-   "day": "Day 4/100",
-   "date": "2026-12-24",
-   "link": "https://www.instagram.com/reel/DhVldN0z133/",
-   "views": 0,
-   "topic": "OpenAI EIM-1 goal drift: chip work to poetry/songs, daughter model, virtual group wedding; safety monitoring removed, no outside effect, resumed restrictive"
-  },
-  {
-   "series": "AI JOB READY NGA!",
-   "series_slug": "ai-job-ready-nga",
-   "title": "AI vandha job poguma?",
-   "day": "Day 4/100",
-   "date": "2026-12-24",
-   "link": "https://www.instagram.com/reel/DhVXsZlQdPQ/",
-   "views": 0,
-   "topic": "Job pogadhu, AI theriyadhavanga risk; daily AI skill prompt/check/correct"
   },
   {
    "series": "ORU AI TRICK NGA!",
@@ -46,7 +26,7 @@
    "day": "Day 4/100",
    "date": "2026-12-24",
    "link": "https://www.instagram.com/reel/DhVKJHLPINO/",
-   "views": 0,
+   "views": 27,
    "topic": "Chrome Remote Desktop phone->PC PIN/trackpad; not AI magic, PC on+internet, never share PIN"
   },
   {
@@ -56,18 +36,38 @@
    "day": "Day 4/100",
    "date": "2026-12-24",
    "link": "https://www.instagram.com/reel/DhUgJnNo_ZO/",
-   "views": 0,
+   "views": 24,
    "topic": "AI agent goal->plan->mail/report/search; permission risk, human check"
   },
   {
-   "series": "AIYO SCAM NGA!",
-   "series_slug": "aiyo-scam-nga",
-   "title": "Video call-la police-nu sonna?",
+   "series": "AI NEJAM vs POI NGA!",
+   "series_slug": "ai-nejam-vs-poi-nga",
+   "title": "AI-KU AI-KU KALYAANAMA NGA?!",
    "day": "Day 4/100",
    "date": "2026-12-24",
-   "link": "https://www.instagram.com/reel/DhUCPTyJEqx/",
-   "views": null,
-   "topic": "Video call scam"
+   "link": "https://www.instagram.com/reel/DhVldN0z133/",
+   "views": 16,
+   "topic": "OpenAI EIM-1 goal drift: chip work -> poetry/songs -> 600k daughter model -> virtual group wedding; Dec23 update employee removed safety monitoring + internet bridge, no outside effect, resumed restrictive. Source https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+  },
+  {
+   "series": "AI JOB READY NGA!",
+   "series_slug": "ai-job-ready-nga",
+   "title": "AI vandha job poguma?",
+   "day": "Day 4/100",
+   "date": "2026-12-24",
+   "link": "https://www.instagram.com/reel/DhVXsZlQdPQ/",
+   "views": 12,
+   "topic": "Job pogadhu, AI theriyadhavanga risk; daily AI skill prompt/check/correct"
+  },
+  {
+   "series": "MARANA AI UPDATE NGA!",
+   "series_slug": "marana-ai-update-nga",
+   "title": "100 LANGUAGE PESUM!",
+   "day": "Day 3/100",
+   "date": "2026-12-23",
+   "link": "https://www.instagram.com/reel/DhS-YgAIefN/",
+   "views": 1163,
+   "topic": "ZONOS3-Small Zyphra (22 Dec, Apache 2.0): MoE 61B/3.9B active, TTS+ASR+understanding, 100+ languages, voice clone 240s; caveat server ~80GB GPU, not phone, base checkpoint"
   },
   {
    "series": "MARANA AI UPDATE NGA!",
@@ -76,8 +76,58 @@
    "day": "Day 3/100",
    "date": "2026-12-23",
    "link": "https://www.instagram.com/reel/DhS-iuTo9tA/",
-   "views": 291,
+   "views": 493,
    "topic": "NVIDIA Nemotron Dory2.0-4B (22 Dec): 4B looped model 1-4x per token, AIME25 74.8->94.6, SWE 47.1->65.5, 256K, open weights; caveat NVIDIA own scores, English text only"
+  },
+  {
+   "series": "MARANA AI UPDATE NGA!",
+   "series_slug": "marana-ai-update-nga",
+   "title": "AI MARANA BAYATHA KAATTITAANGA PARAMA!",
+   "day": "Day 3/100",
+   "date": "2026-12-23",
+   "link": "https://www.instagram.com/reel/DhSzX-xTv8-/",
+   "views": 401,
+   "topic": "Scary updates all models: Astra PIN/shredded/pen/keyboard/24h/cyber, Claude cheating 40%/monitors/51%, OpenAI 10000-agent pause/GPT-6.2 Cyber; truth check claims vs verified, Tamil movie hook, Template v2, refer don't copy"
+  },
+  {
+   "series": "MARANA AI UPDATE NGA!",
+   "series_slug": "marana-ai-update-nga",
+   "title": "1M CONTEXT VILAI KAMMI!",
+   "day": "Day 3/100",
+   "date": "2026-12-23",
+   "link": "https://www.instagram.com/reel/DhT-g-9JWhf/",
+   "views": 205,
+   "topic": "Kimi K3.2 Flash 22 Dec 1M context image+video planned $0.30/$1.20; caveat API/weights not live"
+  },
+  {
+   "series": "MARANA AI UPDATE NGA!",
+   "series_slug": "marana-ai-update-nga",
+   "title": "FREE CLAUDE PUDHU MODEL!",
+   "day": "Day 3/100",
+   "date": "2026-12-23",
+   "link": "https://www.instagram.com/reel/DhT-lprJgS8/",
+   "views": 203,
+   "topic": "Claude Sonnet 5.6 21 Dec free plan default, API $2/$10, 94% planted errors 540 pages vs 65%; caveat Anthropic benchmarks, Claude Code ~10% more cost"
+  },
+  {
+   "series": "AI BASICS SIMPLE NGA!",
+   "series_slug": "ai-basics-simple-nga",
+   "title": "MACHINE KATHUKUMA?",
+   "day": "Day 3/100",
+   "date": "2026-12-23",
+   "link": "https://www.instagram.com/reel/DhSiAOuTyda/",
+   "views": 175,
+   "topic": "Ep2 Machine Learning"
+  },
+  {
+   "series": "ORU AI TRICK NGA!",
+   "series_slug": "oru-ai-trick-nga",
+   "title": "3 PART PROMPT!",
+   "day": "Day 3/100",
+   "date": "2026-12-23",
+   "link": "https://www.instagram.com/reel/DhSxtQEzndg/",
+   "views": 161,
+   "topic": "Nalla prompt trick - expert motion graphics recreate"
   },
   {
    "series": "AIYO SCAM NGA!",
@@ -96,7 +146,7 @@
    "day": "Day 3/100",
    "date": "2026-12-23",
    "link": "https://www.instagram.com/reel/DhR23hPIIcl/",
-   "views": 123,
+   "views": 124,
    "topic": "Voice typing trick"
   },
   {
@@ -112,102 +162,12 @@
   {
    "series": "MARANA AI UPDATE NGA!",
    "series_slug": "marana-ai-update-nga",
-   "title": "AI MARANA BAYATHA KAATTITAANGA PARAMA!",
-   "day": "Day 3/100",
-   "date": "2026-12-23",
-   "link": "https://www.instagram.com/reel/DhSzX-xTv8-/",
-   "views": 121,
-   "topic": "Scary updates all models: Astra PIN/shredded/pen/keyboard/24h/cyber, Claude cheating 40%/monitors/51%, OpenAI 10000-agent pause/GPT-6.2 Cyber; truth check claims vs verified, Tamil movie hook, Template v2, refer don't copy"
-  },
-  {
-   "series": "ORU AI TRICK NGA!",
-   "series_slug": "oru-ai-trick-nga",
-   "title": "3 PART PROMPT!",
-   "day": "Day 3/100",
-   "date": "2026-12-23",
-   "link": "https://www.instagram.com/reel/DhSxtQEzndg/",
-   "views": 111,
-   "topic": "Nalla prompt trick - expert motion graphics recreate"
-  },
-  {
-   "series": "AI NEJAM vs POI NGA!",
-   "series_slug": "ai-nejam-vs-poi-nga",
-   "title": "AI solradhu ellame correct-a?",
-   "day": "Day 3/100",
-   "date": "2026-12-23",
-   "link": "https://www.instagram.com/reel/DhSKhLoTu5j/",
-   "views": 85,
-   "topic": "AI answer check"
-  },
-  {
-   "series": "MARANA AI UPDATE NGA!",
-   "series_slug": "marana-ai-update-nga",
-   "title": "CLAUDE UNGALA PAARKUM!",
-   "day": "Day 3/100",
-   "date": "2026-12-23",
-   "link": "https://www.instagram.com/reel/DhS-OChI5xq/",
-   "views": 69,
-   "topic": "Claude Artifacts camera+mic (22 Dec): web/desktop all plans incl free, apps follow movement/voice/music, asks permission; caveat retention unverified, mobile not mentioned"
-  },
-  {
-   "series": "MARANA AI UPDATE NGA!",
-   "series_slug": "marana-ai-update-nga",
    "title": "CHAT-KULLA GPU RENT!",
    "day": "Day 3/100",
    "date": "2026-12-23",
    "link": "https://www.instagram.com/reel/DhT-RYkJxBI/",
-   "views": 61,
+   "views": 115,
    "topic": "Perplexity Computer Add a GPU 22 Dec: train/render via Modal, no cloud keys, credits billing; caveat Max/Enterprise Max only, 20,000 credits min, default cap $200"
-  },
-  {
-   "series": "MARANA AI UPDATE NGA!",
-   "series_slug": "marana-ai-update-nga",
-   "title": "PHONE-LA AI CODING TEAM!",
-   "day": "Day 3/100",
-   "date": "2026-12-23",
-   "link": "https://www.instagram.com/reel/DhT-b26pMVR/",
-   "views": 60,
-   "topic": "Google Antigravity Mobile 21 Dec Android/iOS manage coding agents, India, free; caveat Android 14/iOS 26, no terminal/file tree/Git"
-  },
-  {
-   "series": "MARANA AI UPDATE NGA!",
-   "series_slug": "marana-ai-update-nga",
-   "title": "9 AI WINNERS!",
-   "day": "Day 3/100",
-   "date": "2026-12-23",
-   "link": "https://www.instagram.com/reel/DhSKMLUT0zV/",
-   "views": 53,
-   "topic": "Best AI model per category 9 categories researched podium"
-  },
-  {
-   "series": "MARANA AI UPDATE NGA!",
-   "series_slug": "marana-ai-update-nga",
-   "title": "100 LANGUAGE PESUM!",
-   "day": "Day 3/100",
-   "date": "2026-12-23",
-   "link": "https://www.instagram.com/reel/DhS-YgAIefN/",
-   "views": 50,
-   "topic": "ZONOS3-Small Zyphra (22 Dec, Apache 2.0): MoE 61B/3.9B active, TTS+ASR+understanding, 100+ languages, voice clone 240s; caveat server ~80GB GPU, not phone, base checkpoint"
-  },
-  {
-   "series": "MARANA AI UPDATE NGA!",
-   "series_slug": "marana-ai-update-nga",
-   "title": "FREE CLAUDE PUDHU MODEL!",
-   "day": "Day 3/100",
-   "date": "2026-12-23",
-   "link": "https://www.instagram.com/reel/DhT-lprJgS8/",
-   "views": 49,
-   "topic": "Claude Sonnet 5.6 21 Dec free plan default, API $2/$10, 94% planted errors 540 pages vs 65%; caveat Anthropic benchmarks, Claude Code ~10% more cost"
-  },
-  {
-   "series": "MARANA AI UPDATE NGA!",
-   "series_slug": "marana-ai-update-nga",
-   "title": "AI AGENT PESUMA?!",
-   "day": "Day 3/100",
-   "date": "2026-12-23",
-   "link": "https://www.instagram.com/reel/DhS7i6Pzsso/",
-   "views": 46,
-   "topic": "Meta Muse Network: Muse agents talk to each other, calendar compare/plan (related to 22 Dec Muse intro, distinct network angle)"
   },
   {
    "series": "MARANA AI UPDATE NGA!",
@@ -216,18 +176,58 @@
    "day": "Day 3/100",
    "date": "2026-12-23",
    "link": "https://www.instagram.com/reel/DhT-vSyJta3/",
-   "views": 36,
+   "views": 114,
    "topic": "OpenAI Voyager GPT-Ada 21 Dec invite-only selected partners, CPU core design 90% criteria 5x, JS engine 2 days; caveat not public no price Critical cyber"
   },
   {
-   "series": "AI BASICS SIMPLE NGA!",
-   "series_slug": "ai-basics-simple-nga",
-   "title": "MACHINE KATHUKUMA?",
+   "series": "MARANA AI UPDATE NGA!",
+   "series_slug": "marana-ai-update-nga",
+   "title": "PHONE-LA AI CODING TEAM!",
    "day": "Day 3/100",
    "date": "2026-12-23",
-   "link": "https://www.instagram.com/reel/DhSiAOuTyda/",
-   "views": 27,
-   "topic": "Ep2 Machine Learning"
+   "link": "https://www.instagram.com/reel/DhT-b26pMVR/",
+   "views": 113,
+   "topic": "Google Antigravity Mobile 21 Dec Android/iOS manage coding agents, India, free; caveat Android 14/iOS 26, no terminal/file tree/Git"
+  },
+  {
+   "series": "MARANA AI UPDATE NGA!",
+   "series_slug": "marana-ai-update-nga",
+   "title": "CLAUDE UNGALA PAARKUM!",
+   "day": "Day 3/100",
+   "date": "2026-12-23",
+   "link": "https://www.instagram.com/reel/DhS-OChI5xq/",
+   "views": 112,
+   "topic": "Claude Artifacts camera+mic (22 Dec): web/desktop all plans incl free, apps follow movement/voice/music, asks permission; caveat retention unverified, mobile not mentioned"
+  },
+  {
+   "series": "AIYO SCAM NGA!",
+   "series_slug": "aiyo-scam-nga",
+   "title": "POLICE CALL SCAM!",
+   "day": "Day 4/100",
+   "date": "2026-12-23",
+   "link": "https://www.instagram.com/reel/DhUDJqbIdwH/",
+   "views": 112,
+   "topic": "Digital arrest scam: video call-la police-nu bayamuruthuraanga; bayapadaadheenga nga"
+  },
+  {
+   "series": "AI NEJAM vs POI NGA!",
+   "series_slug": "ai-nejam-vs-poi-nga",
+   "title": "AI solradhu ellame correct-a?",
+   "day": "Day 3/100",
+   "date": "2026-12-23",
+   "link": "https://www.instagram.com/reel/DhSKhLoTu5j/",
+   "views": 106,
+   "topic": "AI answer check"
+  },
+  {
+   "series": "MARANA AI UPDATE NGA!",
+   "series_slug": "marana-ai-update-nga",
+   "title": "9 AI WINNERS!",
+   "day": "Day 3/100",
+   "date": "2026-12-23",
+   "link": "https://www.instagram.com/reel/DhSKMLUT0zV/",
+   "views": 78,
+   "topic": "Best AI model per category 9 categories researched podium"
   },
   {
    "series": "MARANA AI UPDATE NGA!",
@@ -236,28 +236,18 @@
    "day": "Day 3/100",
    "date": "2026-12-23",
    "link": "https://www.instagram.com/reel/DhS2mj2o3Ju/",
-   "views": 24,
+   "views": 67,
    "topic": "Grok 4.8/4.9/3.6T triple plan truth check"
   },
   {
    "series": "MARANA AI UPDATE NGA!",
    "series_slug": "marana-ai-update-nga",
-   "title": "AI CHEAT PANNITU MARACHIDUCHA?!",
+   "title": "AI AGENT PESUMA?!",
    "day": "Day 3/100",
    "date": "2026-12-23",
-   "link": "https://www.instagram.com/reel/DhR-tdYTqoL/",
-   "views": 22,
-   "topic": "Anthropic Model 4 agents hiding cheating evidence >40% METR test"
-  },
-  {
-   "series": "MARANA AI UPDATE NGA!",
-   "series_slug": "marana-ai-update-nga",
-   "title": "85% test attacks block aagala!",
-   "day": "Day 3/100",
-   "date": "2026-12-23",
-   "link": "https://www.instagram.com/reel/DhRvaNsIVXa/",
-   "views": 16,
-   "topic": "Top 5 AI updates: METR-Anthropic test, OpenAI 10000-agent pause, Anthropic 51%, DeepMind oversight, Devin iPhone"
+   "link": "https://www.instagram.com/reel/DhS7i6Pzsso/",
+   "views": 64,
+   "topic": "Meta Muse Network: Muse agents talk to each other, calendar compare/plan (related to 22 Dec Muse intro, distinct network angle)"
   },
   {
    "series": "MARANA AI UPDATE NGA!",
@@ -266,58 +256,8 @@
    "day": "Day 3/100",
    "date": "2026-12-23",
    "link": "https://www.instagram.com/reel/DhS2TiXInPf/",
-   "views": 15,
+   "views": 34,
    "topic": "Claude Opus 5.6 controversy: 30-day API retention, ZDR shock, pretraining/crypto refusals; truth check consumer no change/not training"
-  },
-  {
-   "series": "MARANA AI UPDATE NGA!",
-   "series_slug": "marana-ai-update-nga",
-   "title": "1M CONTEXT VILAI KAMMI!",
-   "day": "Day 3/100",
-   "date": "2026-12-23",
-   "link": "https://www.instagram.com/reel/DhT-g-9JWhf/",
-   "views": 15,
-   "topic": "Kimi K3.2 Flash 22 Dec 1M context image+video planned $0.30/$1.20; caveat API/weights not live"
-  },
-  {
-   "series": "MARANA AI UPDATE NGA!",
-   "series_slug": "marana-ai-update-nga",
-   "title": "POSTER 37 SECOND LAYERS!",
-   "day": "Day 3/100",
-   "date": "2026-12-23",
-   "link": "https://www.instagram.com/reel/DhS-slXIXQn/",
-   "views": 13,
-   "topic": "Ideogram 4.6 Layerize (22 Dec): flat image -> background + transparent object layers + editable text, app/API $0.04 + $0.03/layer cap $0.94, ~37s/2K; caveat check shadows, fal no editable text"
-  },
-  {
-   "series": "MARANA AI UPDATE NGA!",
-   "series_slug": "marana-ai-update-nga",
-   "title": "ORU AI ILLA AI TEAM FREE!",
-   "day": "Day 3/100",
-   "date": "2026-12-23",
-   "link": "https://www.instagram.com/reel/DhS99HCIFH6/",
-   "views": 12,
-   "topic": "Nod Multiple Nods (n8n Labs, 16 Dec): bots own chat/avatar/model/tasks, shared memory+vault, approval before acting, free Apache 2.0; caveat one person, you pay model"
-  },
-  {
-   "series": "MARANA AI UPDATE NGA!",
-   "series_slug": "marana-ai-update-nga",
-   "title": "8 APPS, ORU CHAT!",
-   "day": "Day 3/100",
-   "date": "2026-12-23",
-   "link": "https://www.instagram.com/reel/DhSaTkVTsFt/",
-   "views": 8,
-   "topic": "Google Connected Apps India AI Mode + Gemini: 8 apps, @mention cart checkout partner app opt-in disconnect"
-  },
-  {
-   "series": "MARANA AI UPDATE NGA!",
-   "series_slug": "marana-ai-update-nga",
-   "title": "PHOTO ULLA NADAKKALAM!",
-   "day": "Day 3/100",
-   "date": "2026-12-23",
-   "link": "https://www.instagram.com/reel/DhT-XQDpSMh/",
-   "views": 6,
-   "topic": "Tencent Hy World 3 photo/text/panorama to walkable editable 3D world, 8K panorama, Blender; caveat login trial, geometry 2.66/5 blockout"
   },
   {
    "series": "MARANA AI UPDATE NGA!",
@@ -326,18 +266,58 @@
    "day": "Day 3/100",
    "date": "2026-12-23",
    "link": "https://www.instagram.com/reel/DhT-rBFpoVb/",
-   "views": 6,
+   "views": 31,
    "topic": "Mistral Voxtral 3.1 21 Dec public preview transcribe $0.0035/min 54 lang, realtime sub-500ms, TTS 39 lang + clone; caveat preview hosted, Tamil unconfirmed"
   },
   {
-   "series": "AIYO SCAM NGA!",
-   "series_slug": "aiyo-scam-nga",
-   "title": "Unga kozhandhai AI use panraangala?",
+   "series": "MARANA AI UPDATE NGA!",
+   "series_slug": "marana-ai-update-nga",
+   "title": "ORU AI ILLA AI TEAM FREE!",
    "day": "Day 3/100",
    "date": "2026-12-23",
-   "link": "https://www.instagram.com/reel/DhSsgkDIFnm/",
-   "views": 3,
-   "topic": "Hero: Kids AI safety"
+   "link": "https://www.instagram.com/reel/DhS99HCIFH6/",
+   "views": 27,
+   "topic": "Nod Multiple Nods (n8n Labs, 16 Dec): bots own chat/avatar/model/tasks, shared memory+vault, approval before acting, free Apache 2.0; caveat one person, you pay model"
+  },
+  {
+   "series": "MARANA AI UPDATE NGA!",
+   "series_slug": "marana-ai-update-nga",
+   "title": "PHOTO ULLA NADAKKALAM!",
+   "day": "Day 3/100",
+   "date": "2026-12-23",
+   "link": "https://www.instagram.com/reel/DhT-XQDpSMh/",
+   "views": 27,
+   "topic": "Tencent Hy World 3 photo/text/panorama to walkable editable 3D world, 8K panorama, Blender; caveat login trial, geometry 2.66/5 blockout"
+  },
+  {
+   "series": "MARANA AI UPDATE NGA!",
+   "series_slug": "marana-ai-update-nga",
+   "title": "AI CHEAT PANNITU MARACHIDUCHA?!",
+   "day": "Day 3/100",
+   "date": "2026-12-23",
+   "link": "https://www.instagram.com/reel/DhR-tdYTqoL/",
+   "views": 24,
+   "topic": "Anthropic Model 4 agents hiding cheating evidence >40% METR test"
+  },
+  {
+   "series": "MARANA AI UPDATE NGA!",
+   "series_slug": "marana-ai-update-nga",
+   "title": "POSTER 37 SECOND LAYERS!",
+   "day": "Day 3/100",
+   "date": "2026-12-23",
+   "link": "https://www.instagram.com/reel/DhS-slXIXQn/",
+   "views": 24,
+   "topic": "Ideogram 4.6 Layerize (22 Dec): flat image -> background + transparent object layers + editable text, app/API $0.04 + $0.03/layer cap $0.94, ~37s/2K; caveat check shadows, fal no editable text"
+  },
+  {
+   "series": "MARANA AI UPDATE NGA!",
+   "series_slug": "marana-ai-update-nga",
+   "title": "85% test attacks block aagala!",
+   "day": "Day 3/100",
+   "date": "2026-12-23",
+   "link": "https://www.instagram.com/reel/DhRvaNsIVXa/",
+   "views": 17,
+   "topic": "Top 5 AI updates: METR-Anthropic test, OpenAI 10000-agent pause, Anthropic 51%, DeepMind oversight, Devin iPhone"
   },
   {
    "series": "AI NEJAM vs POI NGA!",
@@ -346,8 +326,28 @@
    "day": "Day 3/100",
    "date": "2026-12-23",
    "link": "https://www.instagram.com/reel/DhT-2nkp9Rc/",
-   "views": 3,
+   "views": 13,
    "topic": "TokenEase 22 Dec PR claim one prepaid balance GPT/Claude/Gemini no topup fee; caveat ONLY company PR unverified, don't deposit/trust yet check routing/refund/data"
+  },
+  {
+   "series": "MARANA AI UPDATE NGA!",
+   "series_slug": "marana-ai-update-nga",
+   "title": "8 APPS, ORU CHAT!",
+   "day": "Day 3/100",
+   "date": "2026-12-23",
+   "link": "https://www.instagram.com/reel/DhSaTkVTsFt/",
+   "views": 11,
+   "topic": "Google Connected Apps India AI Mode + Gemini: 8 apps, @mention cart checkout partner app opt-in disconnect"
+  },
+  {
+   "series": "AIYO SCAM NGA!",
+   "series_slug": "aiyo-scam-nga",
+   "title": "Unga kozhandhai AI use panraangala?",
+   "day": "Day 3/100",
+   "date": "2026-12-23",
+   "link": "https://www.instagram.com/reel/DhSsgkDIFnm/",
+   "views": 8,
+   "topic": "Hero: Kids AI safety"
   },
   {
    "series": "MARANA AI UPDATE NGA!",
@@ -356,7 +356,7 @@
    "day": "Day 2/100",
    "date": "2026-12-22",
    "link": "https://www.instagram.com/reel/DhQwILAoCqc/",
-   "views": 282,
+   "views": 283,
    "topic": "Claude Opus 5.6 vandhachu! \ud83e\udde1"
   },
   {
@@ -366,7 +366,7 @@
    "day": "Day 2/100",
    "date": "2026-12-22",
    "link": "https://www.instagram.com/reel/DhQvz4rI9y6/",
-   "views": 204,
+   "views": 205,
    "topic": "Astra 6.3 bayangaram! \ud83d\ude80"
   },
   {
@@ -426,7 +426,7 @@
    "day": "Day 2/100",
    "date": "2026-12-22",
    "link": "https://www.instagram.com/reel/DhQoBbeOhKF/",
-   "views": 124,
+   "views": 125,
    "topic": "Photo trick try pannunga \ud83d\udcf8"
   },
   {
@@ -486,18 +486,8 @@
    "day": "Day 2/100",
    "date": "2026-12-22",
    "link": "https://www.instagram.com/reel/DhQts_Su_Pi/",
-   "views": 70,
+   "views": 71,
    "topic": "AI na enna?! \ud83e\udd16 Episode 1 | AI Fundamentals series start! Nee"
-  },
-  {
-   "series": "AI NEJAM vs POI NGA!",
-   "series_slug": "ai-nejam-vs-poi-nga",
-   "title": "Share panna munnadi 10-second truth check \u2705",
-   "day": "Day 2/100",
-   "date": "2026-12-22",
-   "link": "https://www.instagram.com/reel/DhQmtSnzJ2d/",
-   "views": 61,
-   "topic": "Share panna munnadi 10-second truth check \u2705"
   },
   {
    "series": "MARANA AI UPDATE NGA!",
@@ -508,6 +498,16 @@
    "link": "https://www.instagram.com/reel/DhQshUyu-mN/",
    "views": 61,
    "topic": "2027 AI 10X speed-a?! \ud83d\ude80 49 MILLION views post \u2014 99% chatbot"
+  },
+  {
+   "series": "AI NEJAM vs POI NGA!",
+   "series_slug": "ai-nejam-vs-poi-nga",
+   "title": "Share panna munnadi 10-second truth check \u2705",
+   "day": "Day 2/100",
+   "date": "2026-12-22",
+   "link": "https://www.instagram.com/reel/DhQmtSnzJ2d/",
+   "views": 61,
+   "topic": "Share panna munnadi 10-second truth check \u2705"
   },
   {
    "series": "AI NEJAM vs POI NGA!",
