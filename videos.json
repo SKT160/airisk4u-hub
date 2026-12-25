@@ -1,7 +1,7 @@
 {
- "total": 52,
+ "total": 53,
  "counts": {
-  "AIYO SCAM NGA!": 7,
+  "AIYO SCAM NGA!": 8,
   "MARANA AI UPDATE NGA!": 28,
   "ORU AI TRICK NGA!": 6,
   "AI BASICS SIMPLE NGA!": 2,
@@ -9,6 +9,16 @@
   "AI JOB READY NGA!": 3
  },
  "videos": [
+  {
+   "series": "AIYO SCAM NGA!",
+   "series_slug": "aiyo-scam-nga",
+   "title": "SCREENSHOT POI!",
+   "day": "Day 5/100",
+   "date": "2026-12-25",
+   "link": "https://www.instagram.com/reel/DhWnklDTN7t/",
+   "views": 0,
+   "topic": "UPI screenshot scam"
+  },
   {
    "series": "MARANA AI UPDATE NGA!",
    "series_slug": "marana-ai-update-nga",
