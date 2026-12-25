@@ -1,8 +1,8 @@
 {
- "total": 53,
+ "total": 54,
  "counts": {
   "AIYO SCAM NGA!": 8,
-  "MARANA AI UPDATE NGA!": 28,
+  "MARANA AI UPDATE NGA!": 29,
   "ORU AI TRICK NGA!": 6,
   "AI BASICS SIMPLE NGA!": 2,
   "AI NEJAM vs POI NGA!": 6,
@@ -12,12 +12,32 @@
   {
    "series": "AIYO SCAM NGA!",
    "series_slug": "aiyo-scam-nga",
-   "title": "SCREENSHOT POI!",
+   "title": "SCREENSHOT POI! Badge: PAISA VANDHADHA CHECK! Cover: UPI SCREENSHOT SCAM!",
    "day": "Day 5/100",
    "date": "2026-12-25",
    "link": "https://www.instagram.com/reel/DhWnklDTN7t/",
-   "views": 0,
+   "views": null,
    "topic": "UPI screenshot scam"
+  },
+  {
+   "series": "MARANA AI UPDATE NGA!",
+   "series_slug": "marana-ai-update-nga",
+   "title": "GROK 4.8 MARIDUCHU NGA! 1.8 TRILLION!",
+   "day": "Day 5/100",
+   "date": "2026-12-25",
+   "link": "https://www.instagram.com/reel/DhWsv_6Tv7D/",
+   "views": 0,
+   "topic": "Grok 4.8 1.8T Musk claim"
+  },
+  {
+   "series": "AIYO SCAM NGA!",
+   "series_slug": "aiyo-scam-nga",
+   "title": "POLICE CALL SCAM!",
+   "day": "Day 4/100",
+   "date": "2026-12-24",
+   "link": "https://www.instagram.com/reel/DhUDJqbIdwH/",
+   "views": 112,
+   "topic": "Digital arrest / police video-call scam (Kongu version, replaces old DhUCPTyJEqx)"
   },
   {
    "series": "MARANA AI UPDATE NGA!",
@@ -208,16 +228,6 @@
    "link": "https://www.instagram.com/reel/DhS-OChI5xq/",
    "views": 112,
    "topic": "Claude Artifacts camera+mic (22 Dec): web/desktop all plans incl free, apps follow movement/voice/music, asks permission; caveat retention unverified, mobile not mentioned"
-  },
-  {
-   "series": "AIYO SCAM NGA!",
-   "series_slug": "aiyo-scam-nga",
-   "title": "POLICE CALL SCAM!",
-   "day": "Day 4/100",
-   "date": "2026-12-23",
-   "link": "https://www.instagram.com/reel/DhUDJqbIdwH/",
-   "views": 112,
-   "topic": "Digital arrest scam: video call-la police-nu bayamuruthuraanga; bayapadaadheenga nga"
   },
   {
    "series": "AI NEJAM vs POI NGA!",
