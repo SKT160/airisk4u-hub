@@ -1,7 +1,7 @@
 {
- "total": 55,
+ "total": 56,
  "counts": {
-  "AIYO SCAM NGA!": 8,
+  "AIYO SCAM NGA!": 9,
   "MARANA AI UPDATE NGA!": 30,
   "ORU AI TRICK NGA!": 6,
   "AI BASICS SIMPLE NGA!": 2,
@@ -9,6 +9,16 @@
   "AI JOB READY NGA!": 3
  },
  "videos": [
+  {
+   "series": "AIYO SCAM NGA!",
+   "series_slug": "aiyo-scam-nga",
+   "title": "9,100 FAKE AI SKILLS!",
+   "day": "Day 5/100",
+   "date": "2026-12-25",
+   "link": "https://www.instagram.com/reel/DhW7lNwpBVy/",
+   "views": 0,
+   "topic": "JFrog LeaderboardCoup: 9,100+ malicious skills.sh AI skills, Windows infostealer; verify source, never blind-install"
+  },
   {
    "series": "AIYO SCAM NGA!",
    "series_slug": "aiyo-scam-nga",
