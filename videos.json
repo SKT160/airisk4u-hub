@@ -1,14 +1,24 @@
 {
- "total": 58,
+ "total": 59,
  "counts": {
   "AIYO SCAM NGA!": 9,
-  "MARANA AI UPDATE NGA!": 31,
+  "MARANA AI UPDATE NGA!": 32,
   "ORU AI TRICK NGA!": 6,
   "AI BASICS SIMPLE NGA!": 2,
   "AI NEJAM vs POI NGA!": 7,
   "AI JOB READY NGA!": 3
  },
  "videos": [
+  {
+   "series": "MARANA AI UPDATE NGA!",
+   "series_slug": "marana-ai-update-nga",
+   "title": "GLM-5.4 + HY4.1 FREE AI NGA!",
+   "day": "Day 6/100",
+   "date": "2026-12-26",
+   "link": "https://www.instagram.com/reel/DhZKddRsZJe/",
+   "views": 0,
+   "topic": "Fresh open weights 23-24 Dec: GLM-5.4 weights + Tencent Hy4.1 Flash + internet illama use truth check"
+  },
   {
    "series": "MARANA AI UPDATE NGA!",
    "series_slug": "marana-ai-update-nga",
