@@ -1,14 +1,34 @@
 {
- "total": 59,
+ "total": 61,
  "counts": {
-  "AIYO SCAM NGA!": 9,
+  "AIYO SCAM NGA!": 10,
   "MARANA AI UPDATE NGA!": 32,
   "ORU AI TRICK NGA!": 6,
   "AI BASICS SIMPLE NGA!": 2,
-  "AI NEJAM vs POI NGA!": 7,
+  "AI NEJAM vs POI NGA!": 8,
   "AI JOB READY NGA!": 3
  },
  "videos": [
+  {
+   "series": "AIYO SCAM NGA!",
+   "series_slug": "aiyo-scam-nga",
+   "title": "481 CRORE VOICE POI + JOB/TRAIN SCAM NGA!",
+   "day": "Day 6/100",
+   "date": "2026-12-26",
+   "link": "https://www.instagram.com/reel/DhacZ4-J1CD/",
+   "views": 0,
+   "topic": "Rs481.1cr Jan-May 2026 digital arrest loss (15,215 complaints) + voice clone trap + fake job offer + fake train app; family code word, 1930"
+  },
+  {
+   "series": "AI NEJAM vs POI NGA!",
+   "series_slug": "ai-nejam-vs-poi-nga",
+   "title": "83% MEDICAL AI DANGER-A NGA?!",
+   "day": "Day 6/100",
+   "date": "2026-12-26",
+   "link": "https://www.instagram.com/reel/DhZw-FJTvle/",
+   "views": 0,
+   "topic": "Medical AI abandons safe advice Harvard/Science + Deepfake Bill + Photo AI check"
+  },
   {
    "series": "MARANA AI UPDATE NGA!",
    "series_slug": "marana-ai-update-nga",
