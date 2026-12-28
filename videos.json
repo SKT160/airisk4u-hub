@@ -1,14 +1,24 @@
 {
- "total": 68,
+ "total": 69,
  "counts": {
   "AIYO SCAM NGA!": 12,
   "MARANA AI UPDATE NGA!": 34,
-  "ORU AI TRICK NGA!": 6,
+  "ORU AI TRICK NGA!": 7,
   "AI BASICS SIMPLE NGA!": 2,
   "AI NEJAM vs POI NGA!": 9,
   "AI JOB READY NGA!": 5
  },
  "videos": [
+  {
+   "series": "ORU AI TRICK NGA!",
+   "series_slug": "oru-ai-trick-nga",
+   "title": "ENGLISH THERIYAAMA TAMIL PESI VELAI MUDIKKALAAM NGA!",
+   "day": "Day 8/100",
+   "date": "2026-12-28",
+   "link": "https://www.instagram.com/reel/Dhf_AQ7uREQ/",
+   "views": 0,
+   "topic": "Claude live translation Tamil paid beta + IIT Madras Bodhan Tamil AI truth check"
+  },
   {
    "series": "AIYO SCAM NGA!",
    "series_slug": "aiyo-scam-nga",
