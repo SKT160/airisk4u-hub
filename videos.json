@@ -1,7 +1,7 @@
 {
- "total": 67,
+ "total": 68,
  "counts": {
-  "AIYO SCAM NGA!": 11,
+  "AIYO SCAM NGA!": 12,
   "MARANA AI UPDATE NGA!": 34,
   "ORU AI TRICK NGA!": 6,
   "AI BASICS SIMPLE NGA!": 2,
@@ -9,6 +9,16 @@
   "AI JOB READY NGA!": 5
  },
  "videos": [
+  {
+   "series": "AIYO SCAM NGA!",
+   "series_slug": "aiyo-scam-nga",
+   "title": "UNGA KOZHANDHAI PHOTO ORU CLICK-LA YAAR KAIKUM POGALAAM NGA!",
+   "day": "Day 8/100",
+   "date": "2026-12-28",
+   "link": "https://www.instagram.com/reel/DhfkT9iztRe/",
+   "views": 0,
+   "topic": "Kids photo privacy + KYC photo trap truth check"
+  },
   {
    "series": "MARANA AI UPDATE NGA!",
    "series_slug": "marana-ai-update-nga",
