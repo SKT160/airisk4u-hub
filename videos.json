@@ -1,14 +1,24 @@
 {
- "total": 71,
+ "total": 72,
  "counts": {
   "AIYO SCAM NGA!": 12,
   "MARANA AI UPDATE NGA!": 35,
-  "ORU AI TRICK NGA!": 7,
+  "ORU AI TRICK NGA!": 8,
   "AI BASICS SIMPLE NGA!": 2,
   "AI NEJAM vs POI NGA!": 10,
   "AI JOB READY NGA!": 5
  },
  "videos": [
+  {
+   "series": "ORU AI TRICK NGA!",
+   "series_slug": "oru-ai-trick-nga",
+   "title": "5 AM AI START, 8 AM REEL READY NGA?!",
+   "day": "Day 9/100",
+   "date": "2026-12-29",
+   "link": "https://www.instagram.com/reel/Dhhwnu4O_EL/",
+   "views": 0,
+   "topic": "Extra trending SETUP: 5 AM AI scan, script, voice, QC, 8 AM approve; copy vendaam reference mattum, final check human dhaan. Keyword SETUP."
+  },
   {
    "series": "AI NEJAM vs POI NGA!",
    "series_slug": "ai-nejam-vs-poi-nga",
