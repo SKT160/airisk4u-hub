@@ -1,14 +1,24 @@
 {
- "total": 70,
+ "total": 71,
  "counts": {
   "AIYO SCAM NGA!": 12,
   "MARANA AI UPDATE NGA!": 35,
   "ORU AI TRICK NGA!": 7,
   "AI BASICS SIMPLE NGA!": 2,
-  "AI NEJAM vs POI NGA!": 9,
+  "AI NEJAM vs POI NGA!": 10,
   "AI JOB READY NGA!": 5
  },
  "videos": [
+  {
+   "series": "AI NEJAM vs POI NGA!",
+   "series_slug": "ai-nejam-vs-poi-nga",
+   "title": "90% ATS REJECT POI-YA NGA?! Resume Series Ep1",
+   "day": "Day 9/100",
+   "date": "2026-12-29",
+   "link": "https://www.instagram.com/reel/DhhP8bjP9cN/",
+   "views": 0,
+   "topic": "Resume Series Ep1: 90% ATS reject myth truth check; number-ku study illa, JD words match + readable format mukkiyam. Keyword ATS."
+  },
   {
    "series": "MARANA AI UPDATE NGA!",
    "series_slug": "marana-ai-update-nga",
