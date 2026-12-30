@@ -1,14 +1,24 @@
 {
- "total": 74,
+ "total": 75,
  "counts": {
   "AIYO SCAM NGA!": 13,
-  "MARANA AI UPDATE NGA!": 35,
+  "MARANA AI UPDATE NGA!": 36,
   "ORU AI TRICK NGA!": 9,
   "AI BASICS SIMPLE NGA!": 2,
   "AI NEJAM vs POI NGA!": 10,
   "AI JOB READY NGA!": 5
  },
  "videos": [
+  {
+   "series": "MARANA AI UPDATE NGA!",
+   "series_slug": "marana-ai-update-nga",
+   "title": "2 MANI NERAM EXCEL VELAI 2 MINUTE-LA NGA!",
+   "day": "Day 10/100",
+   "date": "2026-12-30",
+   "link": "https://www.instagram.com/reel/DhjseotM5vx/",
+   "views": null,
+   "topic": "Claude Sheets free rollout + Word-Excel demo, limits truth check"
+  },
   {
    "series": "ORU AI TRICK NGA!",
    "series_slug": "oru-ai-trick-nga",
