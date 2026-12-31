@@ -1,7 +1,7 @@
 {
- "total": 80,
+ "total": 81,
  "counts": {
-  "AIYO SCAM NGA!": 14,
+  "AIYO SCAM NGA!": 15,
   "MARANA AI UPDATE NGA!": 37,
   "ORU AI TRICK NGA!": 11,
   "AI BASICS SIMPLE NGA!": 2,
@@ -9,6 +9,16 @@
   "AI JOB READY NGA!": 5
  },
  "videos": [
+  {
+   "series": "AIYO SCAM NGA!",
+   "series_slug": "aiyo-scam-nga",
+   "title": "White text trick, job-e pogum nga!",
+   "day": "Day 11/100",
+   "date": "2026-12-31",
+   "link": "https://www.instagram.com/reel/DhnZHAUp0BK/",
+   "views": 0,
+   "topic": "White text resume trick \u2014 SAFE, Resume Series Ep3"
+  },
   {
    "series": "MARANA AI UPDATE NGA!",
    "series_slug": "marana-ai-update-nga",
