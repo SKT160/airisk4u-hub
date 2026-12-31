@@ -1,14 +1,24 @@
 {
- "total": 78,
+ "total": 79,
  "counts": {
   "AIYO SCAM NGA!": 14,
-  "MARANA AI UPDATE NGA!": 36,
+  "MARANA AI UPDATE NGA!": 37,
   "ORU AI TRICK NGA!": 11,
   "AI BASICS SIMPLE NGA!": 2,
   "AI NEJAM vs POI NGA!": 10,
   "AI JOB READY NGA!": 5
  },
  "videos": [
+  {
+   "series": "MARANA AI UPDATE NGA!",
+   "series_slug": "marana-ai-update-nga",
+   "title": "FREE CLAUDE, IPODHAAN POWERFUL-A NGA?!",
+   "day": "Day 11/100",
+   "date": "2026-12-31",
+   "link": "https://www.instagram.com/reel/DhmNhzQP35h/",
+   "views": null,
+   "topic": "Claude Opus/Sonnet 5.6 swap approved 30Dec: Sonnet free default, Opus paid/API, same price, 1M context, safeguards redirect truth. Keyword CLAUDE. Official system card https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+  },
   {
    "series": "ORU AI TRICK NGA!",
    "series_slug": "oru-ai-trick-nga",
