@@ -1,14 +1,24 @@
 {
- "total": 81,
+ "total": 82,
  "counts": {
   "AIYO SCAM NGA!": 15,
   "MARANA AI UPDATE NGA!": 37,
-  "ORU AI TRICK NGA!": 11,
+  "ORU AI TRICK NGA!": 12,
   "AI BASICS SIMPLE NGA!": 2,
   "AI NEJAM vs POI NGA!": 11,
   "AI JOB READY NGA!": 5
  },
  "videos": [
+  {
+   "series": "ORU AI TRICK NGA!",
+   "series_slug": "oru-ai-trick-nga",
+   "title": "WHATSAPP-LA INDHA SETTING ON PANNALANA, SCAM MESSAGE DIRECT-A VARUM NGA!",
+   "day": "Day 12/100",
+   "date": "2027-01-01",
+   "link": "https://www.instagram.com/reel/DhpRS8nOXez/",
+   "views": null,
+   "topic": "WhatsApp Scam Alert setting ON trick, keyword ALERT. Official SEBI source 8 Dec 2026."
+  },
   {
    "series": "MARANA AI UPDATE NGA!",
    "series_slug": "marana-ai-update-nga",
