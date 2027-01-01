@@ -1,7 +1,7 @@
 {
- "total": 83,
+ "total": 84,
  "counts": {
-  "AIYO SCAM NGA!": 15,
+  "AIYO SCAM NGA!": 16,
   "MARANA AI UPDATE NGA!": 38,
   "ORU AI TRICK NGA!": 12,
   "AI BASICS SIMPLE NGA!": 2,
@@ -9,6 +9,16 @@
   "AI JOB READY NGA!": 5
  },
  "videos": [
+  {
+   "series": "AIYO SCAM NGA!",
+   "series_slug": "aiyo-scam-nga",
+   "title": "NEW YEAR WISH, BANK EMPTY-A NGA?!",
+   "day": "Day 12/100",
+   "date": "2027-01-01",
+   "link": "https://www.instagram.com/reel/Dhp_FUWPEFn/",
+   "views": 0,
+   "topic": "New Year greeting link/.apk install vendaam, keyword SAFE. Official CERT-In CIAD-2026-0020. YouTube https://youtube.com/shorts/M_8yABU4be4"
+  },
   {
    "series": "ORU AI TRICK NGA!",
    "series_slug": "oru-ai-trick-nga",
